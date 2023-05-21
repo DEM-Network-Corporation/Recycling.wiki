@@ -1,5 +1,13 @@
 # Welcome to the Recycling Data Pack wiki!
 
+## Description: A Datapack That Adds Some Recipes To Recycle 
+
+# Index
+
+1 - Introduction
+
+# 1 - Introduction
+
 A Datapack That Adds Some Recipes To Recycle 
 
 This Data Pack Was Made To Avoid Waste
@@ -18,8 +26,7 @@ Example: I Have An Oak Boat But I Don't Need It anymore So, I Transform Them In 
 
 ![Oak_Boat](https://github.com/DEMnetwork/Recycling/assets/105674889/1b314a12-11db-4273-953c-f0ff187a0032)
 
-
-### Important:
+**Important:**
 
 Currently, Only The Following Itens Can Be Recycled:
 
