@@ -5,7 +5,7 @@ A Datapack That Adds Some Recipes To Recycle
 
 # Index
 
-1 - Introduction
+1 - [Introduction](https://github.com/DEMnetwork/Recycling/wiki#1---introduction)
 
 # 1 - Introduction
 
