@@ -41,6 +41,5 @@ Iron Chestplate
 
 Iron Helmet
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------
- 
-Previous [Next](https://github.com/DEMnetwork/Recycling/wiki/Page-2)
+                                                
+**Previous [Next](https://github.com/DEMnetwork/Recycling/wiki/Page-2)**
