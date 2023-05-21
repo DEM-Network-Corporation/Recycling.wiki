@@ -1,1 +1,1 @@
-# Recycling Data Pack Wiki
+# Recycling Wiki
