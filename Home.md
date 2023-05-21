@@ -1,4 +1,4 @@
-# Welcome to the Recycling Data Pack wiki!
+# Welcome to the Recycling wiki!
 
 ## Description:
 A Datapack That Adds Some Recipes To Recycle 
