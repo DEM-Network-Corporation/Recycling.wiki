@@ -26,7 +26,7 @@ Example: I Have An Oak Boat But I Don't Need It anymore So, I Transform Them In 
 
 ![Oak_Boat](https://github.com/DEMnetwork/Recycling/assets/105674889/1b314a12-11db-4273-953c-f0ff187a0032)
 
-**Important:**
+## Important:
 
 Currently, Only The Following Itens Can Be Recycled:
 
