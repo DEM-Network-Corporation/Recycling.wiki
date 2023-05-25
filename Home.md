@@ -5,10 +5,10 @@ A Datapack That Adds Some Recipes To Recycle
 
 # Index
 
-* [1 - Introduction](https://github.com/DEMnetwork/Recycling/wiki#1---introduction)
-* [2 - Recipes](https://github.com/DEMnetwork/Recycling/wiki/Page-2#2---recipes)
-* [3 - Modifying](https://github.com/DEMnetwork/Recycling/wiki/Page-3#3---modifying)
-* [3.1 - Editing](https://github.com/DEMnetwork/Recycling/wiki/Page-3#31---editing)
++  [1 - Introduction](https://github.com/DEMnetwork/Recycling/wiki#1---introduction)
++  [2 - Recipes](https://github.com/DEMnetwork/Recycling/wiki/Page-2#2---recipes)
++  [3 - Modifying](https://github.com/DEMnetwork/Recycling/wiki/Page-3#3---modifying)
++  [3.1 - Editing](https://github.com/DEMnetwork/Recycling/wiki/Page-3#31---editing)
 
 # 1 - Introduction
 
