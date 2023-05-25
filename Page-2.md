@@ -20,3 +20,4 @@
 
 ![2023-05-20_14 41 48](https://github.com/DEMnetwork/Recycling/assets/105674889/b00a40e4-bb64-47c8-bd8d-9ccb88b2aa7d)
 
+**[Previous](https://github.com/DEMnetwork/Recycling/wiki) [Next](https://github.com/DEMnetwork/Recycling/wiki/Page-3)**
