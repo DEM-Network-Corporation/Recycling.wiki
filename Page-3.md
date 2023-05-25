@@ -4,11 +4,11 @@
 
 ***Simple! Just Edit The .json File.***
 
-## 3.1 - Editing
+## 3.1 - Editing Recipes
 
 For An Example I'll Use [chest.json](https://github.com/DEMnetwork/Recycling/blob/main/recycling%20mod/data/crafting/recipes/chest.json)
 
-```
+```json
 {
     "type": "minecraft:crafting_shapeless",
     "ingredients": [
