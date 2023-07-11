@@ -33,7 +33,7 @@ Example: I Have An Oak Boat But I Don't Need It anymore So, I Transform Them In 
 ## 1.1 - How To Install The Mod
 
 1. Download The Mod
-2. And The Dependencies For Your Modloader
+2. Download The Dependencies Of The Mod
 3. Move The Mod To %appdata%/.minecraft/mods
 4. Open The Minecraft Launcher
 
