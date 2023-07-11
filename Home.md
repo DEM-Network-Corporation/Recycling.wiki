@@ -29,5 +29,18 @@ With This Data Pack You Can Transform Objects That Are No Longer Used In An Item
 Example: I Have An Oak Boat But I Don't Need It anymore So, I Transform Them In Five Oak Planks
 
 ![Oak_Boat](https://github.com/DEMnetwork/Recycling/assets/105674889/1b314a12-11db-4273-953c-f0ff187a0032)
-                                                
+
+## 1.1 - How To Install The Mod
+
+1. Download The Mod
+2. And The Dependencies For Your Modloader
+3. Move The Mod To %appdata%/.minecraft/mods
+4. Open The Minecraft Launcher
+
+![Minecraft Launcher](https://github.com/DEMnetwork/Recycling/assets/105674889/d3f7b7d1-250c-44d8-b376-327d78b290f4)
+                                          
+5. Click The Button Play
+6. Wait The Minecraft Start
+7. And You Have Installed The Mod
+
 **Previous [Next](https://github.com/DEMnetwork/Recycling/wiki/Page-2)**
