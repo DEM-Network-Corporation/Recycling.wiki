@@ -3,6 +3,10 @@
 ## Description:
 A Datapack That Adds Some Recipes To Recycle 
 
+<details>
+
+<summary>Index</summary>
+
 # Index
 
 +  [1 - Introduction](https://github.com/DEMnetwork/Recycling/wiki#1---introduction)
@@ -11,6 +15,7 @@ A Datapack That Adds Some Recipes To Recycle
 +  [3 - Modifying](https://github.com/DEMnetwork/Recycling/wiki/Page-3#3---modifying)
 +  [3.1 - Editing Recipes](https://github.com/DEMnetwork/Recycling/wiki/Page-3#31---editing-recipes)
 
+</details>
 
 # 1 - Introduction
 
