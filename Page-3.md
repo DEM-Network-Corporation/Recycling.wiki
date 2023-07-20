@@ -58,6 +58,9 @@ But If We Change Something It Won't Craft The Item:
 
 ![glowstone3](https://github.com/DEMnetwork/Recycling/assets/105674889/4ae813d8-cded-48e5-82f7-b21eb4204754)
 
+*What Is The Recipe Type: `minecraft:crafting_shapeless`?*
+
+***`minecraft:crafting_shapeless` Says The The Recipe Doesn't Have A Pattern
 
 For An Example I'll Use [chest.json](https://github.com/DEMnetwork/Recycling/blob/main/recycling%20mod/data/crafting/recipes/chest.json)
 
@@ -80,4 +83,4 @@ This Will Result This Is Recipe:
 
 ![chest_recipe](https://github.com/DEMnetwork/Recycling/assets/105674889/d0f871dd-79de-4582-a4d3-cdae65fc55f9)
 
-> **Observation: The Ingredient Don't Need to Be Placed Exactly As the Image Above**
+> **Observation: The Ingredient Don't Need to Be Placed Exactly As the Image Above(The Result Will be The Same)**
