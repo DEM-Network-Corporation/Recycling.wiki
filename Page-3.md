@@ -60,7 +60,7 @@ But If We Change Something It Won't Craft The Item:
 
 *What Is The Recipe Type: `minecraft:crafting_shapeless`?*
 
-***`minecraft:crafting_shapeless` Says The The Recipe Doesn't Have A Pattern
+***`minecraft:crafting_shapeless` Says The The Recipe Doesn't Have A Pattern***
 
 For An Example I'll Use [chest.json](https://github.com/DEMnetwork/Recycling/blob/main/recycling%20mod/data/crafting/recipes/chest.json)
 
