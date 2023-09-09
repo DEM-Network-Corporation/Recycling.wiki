@@ -84,3 +84,5 @@ This Will Result This Is Recipe:
 ![chest_recipe](https://github.com/DEMnetwork/Recycling/assets/105674889/d0f871dd-79de-4582-a4d3-cdae65fc55f9)
 
 > **Observation: The Ingredient Don't Need to Be Placed Exactly As the Image Above(The Result Will be The Same)**
+
+The Next Pages Will Be Available [Here](https://dem-network-corporation.gitbook.io/recycling-wiki/)
