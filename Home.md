@@ -1,5 +1,10 @@
 # Welcome to the Recycling wiki!
 
+>**NOTE**: This Wiki Is No Longer Maintained,
+ The Updated Wiki Is Available here: https://dem-network-corporation.gitbook.io/recycling-wiki
+
+
+
 ## Description:
 A Datapack That Adds Some Recipes To Recycle 
 
